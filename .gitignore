@@ -1,5 +1,1 @@
 rdb-alpha/
-db_init.sql
-fix_database.sql
-fix_auth.sh
-init_env.sh
